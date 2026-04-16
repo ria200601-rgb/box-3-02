@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="box template/box template.vcxproj" Id="6c5aab48-7503-46a5-8c1a-1d7c7818dec6" />
+</Solution>
